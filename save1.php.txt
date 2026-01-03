@@ -1,0 +1,13 @@
+<?php
+include('connect.php');
+$f=$_POST['fn'];
+$l=$_POST['ln'];
+$d=$_POST['db'];
+$e=$_POST['em'];
+$pp=$_POST['ps'];
+$n=$_POST['mn'];
+$m=$_POST['mm'];
+$sql="insert into emp1 values('$f','$l','$d','$e','$pp','$n','m')";
+$result=mysqli_query($cn,$sql);
+echo 'you are registered.....!<br>';
+?>
